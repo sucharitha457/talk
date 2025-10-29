@@ -1,0 +1,29 @@
+{
+  "project_info": {
+    "project_number": "357346051073",
+    "project_id": "talko-50b35",
+    "storage_bucket": "talko-50b35.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:357346051073:android:f3258c27f2e18410b06c00",
+        "android_client_info": {
+          "package_name": "com.example.talko"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyAZQh9JFa5tBXFD4_2o3yq_p9PtY-IfDnA"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
